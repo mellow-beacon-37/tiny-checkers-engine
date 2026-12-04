@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/mellow-beacon-37/tiny-checkers-engine/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/mellow-beacon-37/tiny-checkers-engine/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A checkers engine in a single 4 KB Python file (`main.py`, stdlib only): negamax + alpha-beta with a transposition table (bound flags, best-move ordering), killer-move ordering, iterative deepening to a fixed 20,000-node budget, and quiescence search over forced captures. Deterministic — fixed node budget, no clock, no randomness, no model calls. Verified stronger than the round-8 engine (14W 5D 1L over 20 games).
+A checkers engine in a single 4 KB Python file (`main.py`, stdlib only): negamax + alpha-beta with a transposition table (bound flags, best-move ordering), killer-move ordering, MVV-LVA capture ordering, iterative deepening to a fixed 20,000-node budget, and quiescence search over forced captures. Eval: material man 100 / king 300 + advancement + back-rank guard + mobility. Deterministic — fixed node budget, no clock, no randomness, no model calls. Verified stronger than the round-9 candidate (18W 2D 0L over 20 games).
 
 ## Run it
 
