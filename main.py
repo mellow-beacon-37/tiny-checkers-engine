@@ -98,7 +98,7 @@ def sr(b,sd,dep,al,be,pl):
  if not ms:return-10000+pl
  a0=al;bv=-10**9;bm=None
  for mv in od(b,sd,ms,pl):
-  u=ap(b,mv);v=-sr(b,-sd,dep-1,-be,-al,pl+1);un(b,u)
+  u=ap(b,mv);v=-sr(b,-sd,dep-1+(len(ms)<2 and abs(mv[1]-mv[0])>5 and pl<32),-be,-al,pl+1);un(b,u)
   if v>bv:bv=v;bm=mv
   if v>al:al=v
   if al>=be:
